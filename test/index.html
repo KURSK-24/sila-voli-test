@@ -1,127 +1,138 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Твой ключ к цели · калькулятор · Среда своих</title>
-<meta name="description" content="Выбери сферу, пройди шесть ступенек и получи свою фразу «Я та, которая…» и один шаг на завтра">
+<title>Почему ты срываешься на полпути · калькулятор · Среда своих</title>
+<meta name="description" content="Увидь, какой станет твоя жизнь через полгода, пойми, что стоит за срывом, и получи свой ключ на трудный вечер">
+<meta property="og:image" content="https://kursk-24.github.io/sila-voli-test/img/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
-:root{--bg:#FAF6EE;--card:#fff;--line:#E6DDD0;--ink:#181316;--muted:#6A5F65;--brand:#B41335;--brand-d:#8E0D28;--soft:#FBECEF;--dark:#1B1518;
---display:"Unbounded","Arial Black",system-ui,sans-serif;--body:"Golos Text",-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+:root{--bg:#FAF6EE;--line:#E8DED0;--ink:#1C1618;--muted:#6E6266;--brand:#B41335;--brand-d:#8E0D28;--soft:#FBEFF1;--gold:#C9A46A;
+--serif:"Cormorant Garamond",Georgia,serif;--body:"Golos Text",-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);-webkit-font-smoothing:antialiased}
-.wrap{max-width:560px;margin:0 auto;padding:16px 16px 56px}
-header{display:flex;align-items:center;gap:12px;padding:4px 0 14px}
-header img{width:50px;height:50px;border-radius:50%;object-fit:cover;border:2px solid var(--brand)}
-header b{display:block;font:700 14px var(--display)}header span{color:var(--muted);font-size:13px}
-.hero{background:var(--dark);color:#fff;border-radius:24px;padding:26px 20px;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;right:-50px;top:-50px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(180,19,53,.4),transparent 70%)}
-.tag{display:inline-block;background:rgba(180,19,53,.3);border:1px solid rgba(255,155,176,.35);color:#FFD6DF;font-size:11.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:12px}
-h1{font:800 23px/1.2 var(--display)}h1 em{font-style:normal;color:#FF7B95}
-.hero p{color:#E9DCDF;margin-top:12px;font-size:15px}
-.btn{display:block;width:100%;border:0;border-radius:16px;background:var(--brand);color:#fff;font:600 16px var(--body);padding:16px;margin-top:18px;cursor:pointer;text-align:center;text-decoration:none}
-.btn:active{background:var(--brand-d)}.btn.ghost{background:#fff;color:var(--brand);border:2px solid var(--brand)}
-.note{color:#BFAEB4;font-size:12.5px;text-align:center;margin-top:10px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;margin-top:16px}
-.step{color:var(--brand);font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
-.bar{height:6px;background:var(--line);border-radius:9px;margin:10px 0 16px;overflow:hidden}.bar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
-h2{font:700 18px/1.3 var(--display);margin-bottom:14px}
-.opt{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px;font:500 15.5px/1.4 var(--body);color:var(--ink);cursor:pointer}
-.opt small{display:block;color:var(--muted);font-weight:400;font-size:13.5px;margin-top:2px}
-.opt:hover{border-color:var(--brand)}.opt:active{background:var(--soft)}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+.wrap{max-width:520px;margin:0 auto;padding:12px 12px 48px}
+.hero{position:relative;border-radius:28px;overflow:hidden;min-height:640px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:24px 20px 22px;background:#2a1e1b url(../img/hero.jpg) center 30%/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,12,.35) 0%,rgba(20,12,12,.6) 30%,rgba(20,12,12,.9) 60%)}
+.hero>*{position:relative}
+.tag{align-self:flex-start;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.3);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:14px}
+h1{font:700 38px/1.02 var(--serif);letter-spacing:-.01em}h1 em{color:#F4C9A0;font-style:italic}
+.hero p{margin-top:12px;font-size:15.5px;color:#F1E7E2}
+.ul{list-style:none;margin-top:14px}.ul li{padding-left:22px;position:relative;margin-top:7px;font-size:15px}.ul li::before{content:"✦";position:absolute;left:0;color:#F4C9A0}
+.author{display:flex;gap:10px;align-items:center;margin-top:16px;font-size:13px;color:#E6D8D3;line-height:1.4}.author img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid #F4C9A0;flex:none}
+.btn{display:block;width:100%;border:0;border-radius:18px;background:var(--brand);color:#fff;font:600 17px var(--body);padding:17px;margin-top:18px;cursor:pointer;text-align:center;text-decoration:none;box-shadow:0 10px 24px rgba(180,19,53,.3)}
+.btn:active{background:var(--brand-d)}
+.note{font-size:12.5px;text-align:center;margin-top:9px;opacity:.75}
+.card{background:#fff;border:1px solid var(--line);border-radius:26px;padding:22px 18px;margin-top:4px}
+.step{color:var(--brand);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.bar{height:5px;background:var(--line);border-radius:9px;margin:10px 0 18px;overflow:hidden}.bar i{display:block;height:100%;background:var(--brand);width:0;transition:width .35s}
+h2{font:700 27px/1.1 var(--serif);margin-bottom:6px}
+.hint{color:var(--muted);font-size:14.5px;margin-bottom:8px}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:13px 15px;margin-top:9px;font:500 15.5px/1.4 var(--body);color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s}
+.opt:active,.opt.sel{border-color:var(--brand);background:var(--soft)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.sph{position:relative;height:200px;border-radius:20px;overflow:hidden;border:0;cursor:pointer;background:#333 center/cover;color:#fff;text-align:left;padding:12px;display:flex;align-items:flex-end;font:700 21px/1.05 var(--serif)}
+.sph::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(15,8,8,.8))}.sph span{position:relative}
 .hidden{display:none}
-.lvl{display:inline-block;background:var(--soft);color:var(--brand);font-weight:600;border-radius:999px;padding:5px 12px;font-size:13px;margin-bottom:10px}
-.res h2{font-size:21px}.res p{margin-top:10px}
-.box{background:var(--soft);border-radius:16px;padding:14px 16px;margin-top:14px}
-.box b{display:block;color:var(--brand);font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;margin-bottom:4px}
-.phrase{font:700 17px/1.35 var(--display);color:var(--ink)}
-ol.dl{margin:8px 0 0 20px}ol.dl li{margin-top:6px}
-.meter{display:flex;gap:6px;margin:6px 0 4px}.meter i{flex:1;height:10px;border-radius:6px;background:var(--line)}.meter i.on{background:var(--brand)}
 .back{background:none;border:0;color:var(--muted);font:14px var(--body);margin-top:14px;cursor:pointer}
-.inp{width:100%;border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;font:15.5px/1.4 var(--body);margin-top:10px;resize:none}
-.inp:focus{outline:0;border-color:var(--brand)}.hint{color:var(--muted);font-size:14px;margin:-6px 0 6px}
-.lad{list-style:none;margin-top:10px}.lad li{padding:8px 0;border-top:1px dashed var(--line);font-size:14.5px}.lad li b{color:var(--brand);font-size:12px;letter-spacing:.04em;text-transform:uppercase;display:block}
-.cardres{background:var(--dark);color:#fff;border-radius:20px;padding:20px;margin-top:6px}.cardres .k{color:#FFB3C2;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
-.cardres .big{font:800 21px/1.25 var(--display);margin-top:8px}.cardres p{color:#E9DCDF;margin-top:10px;font-size:15px}
-.opt.sel{border-color:var(--brand);background:var(--soft)}
-.fut{font-size:16.5px;line-height:1.6;margin-top:10px;color:#fff}
-.kk{font:600 16px/1.45 var(--body);color:var(--ink);margin-top:8px}
-.vs{display:flex;gap:8px;margin-top:10px}.vs div{flex:1;border-radius:14px;padding:10px 12px;font-size:14px}.vs .a{background:#fff;border:1px solid var(--line)}.vs .b{background:var(--brand);color:#fff}
-.vs small{display:block;font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;opacity:.75;margin-bottom:2px}
-.push{font:800 20px/1.25 var(--display);color:var(--brand);margin-top:4px}
+.fut{position:relative;border-radius:24px;overflow:hidden;color:#fff;padding:22px 18px;background:#2a1e1b url(../img/future.jpg) center/cover}
+.fut::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,12,.55),rgba(20,12,12,.9))}.fut>*{position:relative}
+.k{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#F4C9A0;font-weight:600}
+.fut h3{font:700 30px/1.05 var(--serif);margin:6px 0 10px}
+.fut p{font-size:16px;line-height:1.65;color:#F5ECE8}
+.box{background:var(--soft);border-radius:20px;padding:16px;margin-top:12px}
+.box .k{color:var(--brand)}
+.box h4{font:700 23px/1.1 var(--serif);margin:4px 0 8px}
+.big{font:700 34px/1 var(--serif);color:var(--brand)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.vs div{border-radius:14px;padding:11px 12px;font-size:14px;line-height:1.45}.vs .a{background:#fff;border:1px solid var(--line)}.vs .b{background:var(--brand);color:#fff}
+.vs small{display:block;font-size:11px;letter-spacing:.05em;text-transform:uppercase;opacity:.75;margin-bottom:3px}
+.chan{background:#1C1618;color:#F1E7E2;border-radius:22px;padding:18px;margin-top:14px}.chan h4{font:700 24px/1.1 var(--serif);color:#fff;margin-bottom:8px}
 </style></head><body><div class="wrap">
-<header><img src="../img/avatar.png" alt="Елена Курскова"><div><b>Среда своих · Елена Курскова</b><span>Тело · Энергия · Деньги · Блог и бизнес</span></div></header>
-<section id="s0" class="hero"><span class="tag">Калькулятор · 3 минуты</span>
-<h1>Найди свой <em>ключ</em>, чтобы не сорваться и дойти до цели</h1>
-<p>Хочешь похудеть, высыпаться, навести порядок в деньгах или вести блог. А вечером ты устала, и большая цель проигрывает булке, телефону или «начну с понедельника». Ответь на 5 вопросов: увидишь, какой станет твоя жизнь через полгода, что на самом деле стоит за срывом и что сделать в трудный момент</p>
-<button class="btn" onclick="go()">Найти мой ключ</button><div class="note">Без регистрации · результат сразу на экране</div></section>
+
+<section id="s0" class="hero"><span class="tag">Бесплатно · 3 минуты</span>
+<h1>Почему ты срываешься на полпути и как всё-таки дойти до <em>своей цели</em></h1>
+<p>Ты точно знаешь, чего хочешь: похудеть, наконец высыпаться, закрыть вопрос с деньгами, жить в своей квартире. Первую неделю всё идёт отлично, а потом наступает обычный вечер, ты устала, и большая цель проигрывает булке, телефону или «начну с понедельника»</p>
+<ul class="ul"><li>Увидишь, какой станет твоя жизнь через полгода, если ты не бросишь</li><li>Поймёшь, что на самом деле стоит за срывом</li><li>Получишь свой ключ на трудный вечер и слова, которые помогут не сдаться</li></ul>
+<div class="author"><img src="../img/avatar.png" alt=""><div>Елена Курскова, «Среда своих». Больше тысячи клиентов за пять лет онлайн, и быстрее всех к результату приходили те, кто переставал держаться на силе воли</div></div>
+<button class="btn" onclick="go()">Найти мой ключ</button><div class="note">Без регистрации, результат сразу на экране</div></section>
+
 <section id="q" class="card hidden"><div class="step" id="stepn"></div><div class="bar"><i id="bar"></i></div><h2 id="qt"></h2><p class="hint" id="qh"></p><div id="opts"></div><button class="back" onclick="back()">← назад</button></section>
-<section id="r" class="card res hidden"></section>
+<section id="r" class="hidden"></section>
 </div>
 <script>
 var YM_ID=114898493;function goal(n,p){try{if(window.ym)ym(YM_ID,'reachGoal',n,p)}catch(e){}}
 var SPH={
-body:{n:"Тело и вес",id:"заботится о своём теле каждый день",
-tr:["Вечером устаю, и тянет к сладкому или булке","Начинаю с понедельника, а к среде всё сдувается","Нет сил и времени на тренировку","Заедаю, когда нервничаю"],
-bo:[["Лёгкость по утрам","Ты просыпаешься, и тело лёгкое. Не надо полчаса раскачиваться"],["Одежда, которую хочется носить","Ты открываешь шкаф и надеваешь то, что нравится, а не то, что прячет"],["Фото без стеснения","На фото ты больше не прячешься за спины подруг"],["Силы на детей и близких","Вечером у тебя ещё есть силы погулять и поиграть с детьми"],["Уважение к себе","Ты знаешь, что держишь слово, данное себе, и это видно по осанке"],["«Ты что-то изменилась»","Тебе говорят: «Ты что-то изменилась», и ты улыбаешься"]],
-vs:["Булка радует минут пять","Лёгкость в теле радует каждый день"]},
-sleep:{n:"Сон и энергия",id:"бережёт свой сон и свою энергию",
-tr:["Сижу в телефоне до ночи","Ложусь поздно, потому что вечер - единственное время для себя","Просыпаюсь разбитой, даже если спала","Днём держусь на кофе"],
-bo:[["Утро без ненависти к будильнику","Ты просыпаешься чуть раньше будильника и не ненавидишь утро"],["Ясная голова","Голова ясная до вечера, и дела, на которые уходил день, делаются за час"],["Спокойствие с близкими","Ты больше не срываешься на близких от усталости"],["Свободный час для себя","У тебя появляется свободный час, потому что дела идут быстрее"],["Отдохнувшее лицо","В зеркале отдохнувшее лицо, а не круги под глазами"],["Силы на всё","Сил хватает и на работу, и на прогулку, и на себя"]],
-vs:["Ещё полчаса ленты дают пять минут удовольствия","Выспаться - это целый день с силами"]},
-money:{n:"Деньги",id:"знает свои цифры и спокойно говорит о деньгах",
-tr:["Трачу на эмоциях, а потом не понимаю, куда ушли деньги","Стыдно поднять цену или попросить больше","Откладываю разбор финансов, страшно смотреть","Хватаюсь за подработки, на которые нет сил"],
-bo:[["Запас на чёрный день","У тебя есть запас на несколько месяцев жизни, и тревога ушла"],["Без долгов","Ты больше не вздрагиваешь от уведомлений банка"],["Отпуск без подсчётов","Ты едешь в отпуск и не считаешь каждую чашку кофе"],["Помощь близким","Ты можешь помочь родителям и детям и не отказывать себе"],["Спокойная цена","Ты называешь свою цену спокойно, без оправданий"],["Свобода выбора","Ты выбираешь сама, а не соглашаешься на то, что есть"]],
-vs:["Покупка на эмоциях радует день","Запас денег даёт спокойствие каждый месяц"]},
-blog:{n:"Блог и продажи",id:"выходит к людям каждый будний день",
-tr:["Сажусь писать пост и залипаю: «не о чем писать»","Стыдно показываться, вдруг знакомые увидят","Пишу, а реакции нет, и руки опускаются","Боюсь продавать в блоге"],
-bo:[["Заявки сами","Тебе сами пишут в личку: «Хочу к вам»"],["Свой график","Ты работаешь, откуда хочешь, и сама планируешь свой день"],["Узнаваемость","Тебя узнают и цитируют в твоей теме"],["Доход из блога","Блог приносит деньги, а не только отнимает время"],["Пост за полчаса","Ты пишешь пост за полчаса, без часа сомнений"],["Свои люди","Вокруг тебя люди, которые тебя читают и ждут"]],
-vs:["Отложить пост приятно минут десять","Блог, который приводит клиентов, кормит годами"]},
-biz:{n:"Свой бизнес",id:"каждый день делает шаг к продажам",
-tr:["Доделываю продукт вместо того, чтобы продавать","Страшно предложить и услышать отказ","Хватаюсь за всё сразу и выгораю","Всё делаю руками и не успеваю расти"],
-bo:[["Продажи каждую неделю","Продажи идут каждую неделю, а не раз в сезон"],["Помощники","Рутину делают помощники, а ты занимаешься главным"],["Выходные","У тебя есть выходные, и дело без тебя не рушится"],["Доход выше найма","Ты получаешь больше, чем на любой работе"],["Гордость за дело","Клиенты благодарят, и ты гордишься тем, что создала"],["Свобода","Ты сама решаешь, с кем работать и сколько"]],
-vs:["Отложить продажу спокойно на один день","Стабильные продажи дают спокойствие на годы"]},
-love:{n:"Отношения",id:"живёт полной жизнью уже сейчас",
-tr:["Жду, что всё начнётся потом: когда похудею, когда будут деньги","Молчу о том, что чувствую, а потом взрываюсь","Ставлю всех выше себя","Боюсь снова обжечься"],
-bo:[["Тепло рядом","Рядом человек, с которым тепло и спокойно"],["Меня слышат","Ты говоришь о своих чувствах, и тебя слышат"],["Вечера без ссор","Вечера проходят без ссор и тяжёлого молчания"],["Любовь к себе","Ты относишься к себе так, как хочешь, чтобы относились к тебе"],["Пример детям","Дети видят счастливую маму"],["Жизнь сейчас","Ты больше не ждёшь «потом», ты живёшь сейчас"]],
-vs:["Промолчать проще минут на пять","Сказать о чувствах значит спокойные отношения на годы"]}};
+body:{n:"Тело и вес",img:"body",id:"та, которая заботится о своём теле, даже когда устала",
+tr:["Вечером, когда устала, тянет на сладкое или булку, и я себе её разрешаю","Начинаю с понедельника, а к среде всё сдувается","Срываюсь, когда нервничаю или обижаюсь","Записалась в зал, сходила пару раз, и всё","Доедаю за детьми и перекусываю на бегу","В гостях и на праздниках отпускаю себя полностью"],
+pq:"Что в теле сейчас больнее всего?",
+pa:[["Стесняюсь раздеться, даже перед мужем выключаю свет","Ты больше не выключаешь свет и не прячешься под одеялом, тебе нравится, как ты выглядишь"],["Ношу одежду на размер больше, чтобы ничего не обтягивало","Ты покупаешь вещи по фигуре, и в примерочной тебе больше не хочется плакать"],["Удаляю свои фото и прячусь за спины на общих снимках","Ты встаёшь в центр общего фото и спокойно выкладываешь снимки с моря"],["Болят спина и колени, тяжело подниматься по лестнице","Ты поднимаешься на свой этаж и даже не замечаешь этого, спина и колени перестали о себе напоминать"],["Нет сил, после работы хочется только лечь","После работы у тебя остаются силы, и вечер больше не уходит на диван"],["Стыдно перед собой, что опять не смогла","Тебе больше не стыдно перед собой, потому что ты держишь слово, которое себе дала"]],
+bo:[["Нравиться себе в зеркале","По утрам ты подходишь к зеркалу и улыбаешься тому, что видишь"],["Носить то, что хочется","Ты надеваешь платье, о котором давно мечтала, и ловишь на себе взгляды"],["Лёгкость и энергия","Тело стало лёгким, ты просыпаешься бодрой и успеваешь за день больше, чем раньше за два"],["Отпуск без стеснения","На пляже ты спокойно идёшь к морю в купальнике и не думаешь, как выглядишь со спины"],["Здоровье на годы вперёд","Ты знаешь, что и в пятьдесят, и в шестьдесят будешь активной и лёгкой на подъём"],["Пример детям","Дети видят маму, которая занимается собой, и сами тянутся за тобой"],["Женская уверенность","Ты снова чувствуешь себя женщиной, и это меняет то, как с тобой разговаривают"],["Уважение к себе","Ты знаешь, что на себя можно положиться, и это переносится на всё остальное"]],
+vs:["Булка радует минут пять, а потом снова стыдно перед зеркалом","Тело, которое тебе нравится, радует каждое утро"]},
+sleep:{n:"Сон и энергия",img:"sleep",id:"та, которая бережёт свою энергию и ложится вовремя",
+tr:["Залипаю в телефоне до ночи, хотя глаза слипаются","Вечер единственное время для себя, и мне жалко ложиться","Доделываю дела ночью, потому что днём не успела","Ворочаюсь, в голове крутятся мысли","Просыпаюсь разбитой, даже если спала восемь часов","Весь день держусь на кофе и сладком"],
+pq:"Что из-за этого болит больше всего?",
+pa:[["Утром еле встаю и ненавижу будильник","Ты просыпаешься чуть раньше будильника и встаёшь без борьбы с собой"],["Срываюсь на близких от усталости","Ты больше не срываешься на детей и мужа, у тебя просто хватает терпения"],["Голова как в тумане, всё делаю медленно","Голова ясная, и дела, на которые раньше уходил весь день, ты закрываешь за пару часов"],["Нет сил ни на спорт, ни на себя","У тебя появились силы на прогулку, на тренировку и на себя"],["Выгляжу уставшей, круги под глазами","В зеркале отдохнувшее лицо, и тебя спрашивают, где ты отдыхала"],["Чувствую, что жизнь проходит мимо","Ты снова чувствуешь вкус жизни и больше не просто доживаешь до вечера"]],
+bo:[["Успевать больше","Энергия важнее времени, и теперь ты это чувствуешь: за час с силами ты делаешь то, на что раньше уходил день"],["Спокойствие с близкими","Дома стало тише и теплее, потому что ты больше не живёшь на пределе"],["Свежесть и красота","Кожа посвежела, и тебе нужно меньше косметики, чтобы выглядеть хорошо"],["Ясная голова в работе","В работе ты быстро соображаешь и принимаешь решения без бесконечных сомнений"],["Силы на спорт","Тебе хватает сил на тренировку, и тело тоже начинает меняться"],["Хорошее настроение","Ты стала спокойнее и веселее, и мелочи больше не выводят из себя"],["Тихое утро для себя","У тебя появилось тихое утро с кофе, пока все ещё спят"],["Здоровье","Ты реже болеешь, потому что организм наконец успевает восстанавливаться"]],
+vs:["Ещё полчаса ленты дают пять минут удовольствия, а завтра весь день разбит","Выспаться значит прожить завтрашний день с силами"]},
+money:{n:"Деньги и своё дело",img:"money",id:"та, которая знает, сколько ей нужно, и спокойно за этим идёт",
+tr:["Трачу на эмоциях, а потом не понимаю, куда ушли деньги","Стыдно назвать свою цену или попросить больше","Откладываю разбор финансов, страшно смотреть в цифры","Начинаю блог или своё дело и бросаю, когда нет быстрых денег","Хватаюсь за всё подряд и выгораю","Боюсь продавать, кажется, что навязываюсь"],
+pq:"Что в деньгах сейчас больнее всего?",
+pa:[["Снимаю жильё, и даже на аренду денег впритык","Ты больше не считаешь дни до оплаты аренды и уже откладываешь на своё жильё"],["Есть долги и кредиты","Долги закрыты, и ты больше не вздрагиваешь от уведомлений банка"],["Считаю каждую покупку в магазине","Ты кладёшь в корзину то, что хочешь, и не смотришь на ценник каждой мелочи"],["Не могу помогать родителям и детям так, как хочу","Ты помогаешь близким и не отказываешь при этом себе"],["Отпуск раз в несколько лет или вообще никогда","Ты уже выбираешь, куда поедешь во второй отпуск в этом году"],["Тревога за завтра, нет никакого запаса","У тебя есть запас денег, и тревога за завтра ушла"]],
+bo:[["Своё жильё","Ты живёшь в своей квартире, где всё устроено так, как нравится тебе"],["Отпуск два раза в год","Два раза в год ты уезжаешь туда, куда хочешь, а не туда, куда хватило денег"],["Спокойствие","Ты спокойна, потому что знаешь, что деньги есть и будут"],["Лучшие условия жизни","Ты живёшь в хорошем районе, ходишь в хороший зал и покупаешь качественные вещи"],["Помогать близким","Ты помогаешь родителям и детям, и это радость, а не последние деньги"],["Дело, которое кормит","Твоё дело или блог приносят деньги стабильно, каждый месяц"],["Свобода и свой график","Ты сама решаешь, когда работать и сколько отдыхать"],["Одежда и уход без чувства вины","Ты покупаешь одежду и уход, которые хочется, и не оправдываешься даже перед собой"]],
+vs:["Покупка на эмоциях радует один день","Деньги, которые ты отложила, каждый месяц приближают тебя к своей квартире"]},
+love:{n:"Отношения",img:"love",id:"та, которая уважает себя и говорит о своих чувствах",
+tr:["Жду, что всё начнётся потом, когда похудею или будут деньги","Молчу о том, что чувствую, а потом взрываюсь","Ставлю всех выше себя, а потом обижаюсь","Снова выбираю тех, кто меня не ценит","Боюсь снова обжечься и никого не подпускаю","Вечером сижу в телефоне вместо того, чтобы поговорить"],
+pq:"Что в отношениях сейчас больнее всего?",
+pa:[["Одиноко, даже когда рядом кто-то есть","Рядом с тобой человек, с которым тепло, и одиночество осталось в прошлом"],["Нас разделяют быт и молчание","Вечерами вы снова разговариваете и смеётесь"],["Ссоримся из-за мелочей","Мелкие ссоры ушли, вы научились договариваться"],["Меня не слышат и не ценят","Тебя слышат, и о твоих желаниях спрашивают"],["Давно одна и уже не верю, что встречу своего человека","Ты снова веришь, что достойна любви, и это видно по тому, как ты живёшь"],["Неловко, когда спрашивают про личную жизнь","Тебе больше не хочется отводить глаза, когда спрашивают, как у тебя на личном"]],
+bo:[["Тепло и надёжность","Ты знаешь, что есть плечо, на которое можно опереться"],["Семья","У вас семья, в которой хочется жить"],["Пример детям","Дети видят, как родители любят и уважают друг друга"],["Чувствовать себя любимой","Ты чувствуешь себя любимой женщиной каждый день"],["Спокойный дом","Дома спокойно, и туда хочется возвращаться"],["Путешествовать вдвоём","Вы путешествуете вдвоём и строите общие планы"],["Быть собой","Тебе больше не нужно подстраиваться, рядом с ним ты просто ты"],["Любовь к себе","Ты относишься к себе так, как хочешь, чтобы относились к тебе"]],
+vs:["Промолчать проще минут на пять, а потом обида копится неделями","Один честный разговор даёт спокойствие на месяцы"]}};
 var NEED=[
-["Отдохнуть","Тебе нужен отдых. Дай его себе напрямую: 10 минут лёжа с закрытыми глазами, без телефона. Срыв отдыха не даёт, он только забирает силы"],
-["Награду за тяжёлый день","Тебе нужна награда. Придумай её заранее, утром: ванна, любимый сериал, звонок подруге. Награда будет, просто другая"],
-["Успокоиться","Тебе нужно успокоиться. Подыши: вдох на 4 счёта, выдох на 6, пять раз. И только потом решай, что делать"],
-["Тепло и внимание","Тебе нужно тепло. Напиши близкому человеку или обними кого-то из своих. Вот что на самом деле было нужно"],
-["Выключить голову","Тебе нужно выключить голову. Пятнадцать минут прогулки или горячий душ сделают это лучше"]];
+["Отдохнуть, просто выдохнуть","Тебе нужен отдых. Дай его себе напрямую и без чувства вины: ляг на десять минут с закрытыми глазами, без телефона, и разреши себе ничего не делать. Срыв отдыха не даёт, он только забирает последние силы"],
+["Награду за тяжёлый день","Тебе нужна награда, и это нормально, ты её заслужила. Только придумай её заранее, ещё утром: ванна, любимый сериал, звонок подруге, новая книга. Награда будет, просто такая, после которой не стыдно"],
+["Успокоиться, перестать тревожиться","Тебе нужно успокоиться. Сделай пять медленных вдохов так, чтобы выдох был длиннее вдоха, и только потом решай, что делать дальше. На тревоге решения принимаются такие, о которых потом жалеешь"],
+["Тепло и внимание","Тебе нужно тепло. Напиши близкому человеку, позвони маме или подруге, обними ребёнка. Очень часто нужно было именно это, а булка, лента и покупка просто оказались ближе"],
+["Выключить голову","Тебе нужно выключить голову. Пятнадцать минут прогулки, горячий душ или музыка в наушниках сделают это лучше и не оставят после себя сожаления"],
+["Почувствовать, что я хоть что-то контролирую","Тебе нужно почувствовать опору. Сделай одно маленькое дело до конца, хоть разбери один ящик или ответь на одно сообщение. Маленькая победа возвращает ощущение, что ты управляешь своей жизнью"]];
 var HARD=[
-["Держусь, всё нормально","Ты уже идёшь","Не сбавляй. Один маленький шаг каждый день, и через полгода ты будешь там, где описано выше"],
-["Тяжело, но иду","Тяжело, потому что ты идёшь в гору","Внизу всегда легко. Сделай сегодня совсем маленький шаг на 2 минуты. Этого хватит, чтобы не выпасть"],
-["Хочется всё бросить","Соберись. Ты можешь","Сегодня ничего не бросай и ничего не решай. Сделай один шаг на 2 минуты и ложись спать. Утром станет легче. Ты дошла до конца этого теста, значит, тебе не всё равно"]];
-var sph=null,tr=null,need=null,bo=[],hard=null,cur=0,T=5;
+["Держусь, всё нормально","Ты уже идёшь, и это главное","Не сбавляй темп и не жди особенного настроения. Один маленький шаг каждый день, и через полгода ты будешь жить так, как написано выше"],
+["Тяжело, но иду","Тяжело, потому что ты идёшь в гору","Внизу всегда легко, там никто никуда не идёт. Сделай сегодня совсем маленький шаг, хоть на две минуты, этого хватит, чтобы не выпасть из своего ритма. Завтра будет чуть легче, а через месяц ты удивишься, что когда-то это давалось с боем"],
+["Хочется всё бросить","Соберись. Ты можешь","Сегодня ничего не бросай и ничего не решай, на усталую голову такие решения не принимаются. Сделай один шаг на две минуты и ложись спать, утром всё будет выглядеть по-другому. И помни, что ты дошла до конца этого теста, значит, тебе не всё равно, а это уже половина пути"]];
+var SUM=[100000,200000,300000,600000];
+var st={},cur=0;
+function steps(){return st.s==="money"?["s","t","p","m","n","b","h"]:["s","t","p","n","b","h"]}
 function show(id){["s0","q","r"].forEach(function(x){document.getElementById(x).classList.toggle("hidden",x!==id)});window.scrollTo(0,0)}
-function go(){cur=0;sph=tr=need=hard=null;bo=[];goal('start');render()}
-function esc(s){return s.replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function go(){st={b:[]};cur=0;goal('start');render()}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function lc(s){return s.charAt(0).toLowerCase()+s.slice(1)}
-function btn(t,f,cls){var b=document.createElement("button");b.className="opt"+(cls?" "+cls:"");b.textContent=t;b.onclick=f;document.getElementById("opts").appendChild(b);return b}
+function fmt(n){return n.toLocaleString("ru-RU").replace(/\u00a0/g," ")}
+function O(){return document.getElementById("opts")}
+function btn(t,f,sel){var b=document.createElement("button");b.className="opt"+(sel?" sel":"");b.textContent=t;b.onclick=f;O().appendChild(b);return b}
 function head(t,h){document.getElementById("qt").textContent=t;document.getElementById("qh").textContent=h||""}
-function render(){show("q");document.getElementById("opts").innerHTML="";
-document.getElementById("stepn").textContent="Вопрос "+(cur+1)+" из "+T;document.getElementById("bar").style.width=(cur/T*100)+"%";
-var S=sph&&SPH[sph];
-if(cur===0){head("Какая цель тебе сейчас важнее всего?","Выбери одну. Остальные можно пройти потом");Object.keys(SPH).forEach(function(k){btn(SPH[k].n,function(){sph=k;cur=1;render()})})}
-else if(cur===1){head("Где ты обычно срываешься?","Тот самый момент, когда большая цель проигрывает");S.tr.forEach(function(t,i){btn(t,function(){tr=i;cur=2;render()})})}
-else if(cur===2){head("А что тебе на самом деле нужно в этот момент?","Прислушайся. За срывом почти всегда стоит что-то другое");NEED.forEach(function(n,i){btn(n[0],function(){need=i;cur=3;render()})})}
-else if(cur===3){head("Что для тебя самое ценное в результате?","Выбери до трёх. Это и есть твоё большое «зачем»");
-S.bo.forEach(function(b,i){var el=btn(b[0],function(){var k=bo.indexOf(i);if(k>-1){bo.splice(k,1);el.classList.remove("sel")}else if(bo.length<3){bo.push(i);el.classList.add("sel")}},bo.indexOf(i)>-1?"sel":"")});
-var nb=document.createElement("button");nb.className="btn";nb.textContent="Дальше";nb.onclick=function(){if(bo.length){cur=4;render()}};document.getElementById("opts").appendChild(nb)}
-else{head("Как тебе с этой целью прямо сейчас?","Честно, это никто не увидит");HARD.forEach(function(h,i){btn(h[0],function(){hard=i;result()})})}}
+function next(){cur++;cur>=steps().length?result():render()}
+function render(){show("q");O().innerHTML="";var S=st.s&&SPH[st.s],k=steps()[cur],n=steps().length;
+document.getElementById("stepn").textContent="Вопрос "+(cur+1)+" из "+n;document.getElementById("bar").style.width=(cur/n*100)+"%";
+if(k==="s"){head("Какая цель для тебя сейчас самая важная?","Выбери одну, остальные можно пройти потом");var g=document.createElement("div");g.className="grid";O().appendChild(g);
+Object.keys(SPH).forEach(function(x){var b=document.createElement("button");b.className="sph";b.style.backgroundImage="url(../img/"+SPH[x].img+".jpg)";b.innerHTML="<span>"+SPH[x].n+"</span>";b.onclick=function(){st.s=x;st.b=[];next()};g.appendChild(b)})}
+else if(k==="t"){head("Где ты обычно сдаёшься?","Тот самый момент, когда большая цель проигрывает");S.tr.forEach(function(t,i){btn(t,function(){st.t=i;next()},st.t===i)})}
+else if(k==="p"){head(S.pq,"Выбери то, что отзывается сильнее всего");S.pa.forEach(function(a,i){btn(a[0],function(){st.p=i;next()},st.p===i)})}
+else if(k==="m"){head("Сколько в месяц тебе нужно, чтобы жить спокойно?","Чтобы хватало на жизнь, на себя, на близких, и ещё оставалось на квартиру и отпуск");SUM.forEach(function(v,i){btn((i===3?"от ":"")+fmt(v)+" ₽",function(){st.m=v;next()},st.m===v)})}
+else if(k==="n"){head("А что тебе на самом деле нужно в этот момент?","Прислушайся к себе. За срывом почти всегда стоит что-то другое");NEED.forEach(function(a,i){btn(a[0],function(){st.n=i;next()},st.n===i)})}
+else if(k==="b"){head("Зачем тебе это на самом деле?","Выбери до трёх. Это твоё большое «зачем», ради которого стоит не бросать");
+S.bo.forEach(function(a,i){var el=btn(a[0],function(){var j=st.b.indexOf(i);if(j>-1){st.b.splice(j,1);el.classList.remove("sel")}else if(st.b.length<3){st.b.push(i);el.classList.add("sel")}},st.b.indexOf(i)>-1)});
+var nb=document.createElement("button");nb.className="btn";nb.textContent="Дальше";nb.onclick=function(){if(st.b.length)next()};O().appendChild(nb)}
+else{head("Как тебе с этой целью прямо сейчас?","Ответь честно, это видишь только ты");HARD.forEach(function(a,i){btn(a[0],function(){st.h=i;next()})})}}
 function back(){if(cur===0){show("s0");return}cur--;render()}
-function result(){var S=SPH[sph],H=HARD[hard],fut=bo.map(function(i){return esc(S.bo[i][1])}).join(". ");
-document.getElementById("r").innerHTML='<span class="lvl">'+S.n+'</span>'+
-'<div class="cardres"><div class="k">Ты через полгода</div><p class="fut">'+fut+'.</p><p>И всё это потому, что однажды в трудный вечер ты выбрала себя</p></div>'+
-'<div class="box"><b>Твой ключ на трудный момент</b>Когда: '+esc(lc(S.tr[tr]))+'<div class="kk">'+esc(NEED[need][1])+'</div>'+
+function result(){var S=SPH[st.s],H=HARD[st.h];
+var fut=esc(S.pa[st.p][1])+". "+st.b.map(function(i){return esc(S.bo[i][1])}).join(". ")+".";
+var money=st.s==="money"?'<div class="box"><div class="k">Твоя цифра</div><div class="big" style="margin-top:6px">'+fmt(st.m)+' ₽ в месяц</div><p style="margin-top:8px">Это '+fmt(Math.round(st.m/30))+' ₽ в день. Пока цифры нет, деньги кажутся чем-то большим и страшным, а когда она названа, это уже план: ты можешь посчитать, сколько продаж, клиентов или часов работы тебе нужно в месяц, и идти по шагам</p></div>':"";
+document.getElementById("r").innerHTML=
+'<div class="fut"><div class="k">'+esc(S.n)+'</div><h3>Ты через полгода</h3><p>Представь, что прошло полгода и ты не бросила. '+fut+'</p><p style="margin-top:10px;color:#F4C9A0">И всё это началось с одного трудного вечера, когда ты выбрала себя</p></div>'+money+
+'<div class="box"><div class="k">Твой ключ на трудный вечер</div><h4>Когда '+esc(lc(S.tr[st.t]))+'</h4><p>В этот момент ты устала, сил почти нет, и голова выбирает самое быстрое удовольствие. Спорить с собой бесполезно, поэтому дай себе то, что на самом деле нужно, только другим способом</p><p style="margin-top:10px;font-weight:600">'+esc(NEED[st.n][1])+'</p>'+
 '<div class="vs"><div class="a"><small>Сейчас</small>'+esc(S.vs[0])+'</div><div class="b"><small>Через полгода</small>'+esc(S.vs[1])+'</div></div></div>'+
-'<div class="box"><b>Если сейчас трудно</b><div class="push">'+esc(H[1])+'</div><p style="margin-top:6px">'+esc(H[2])+'</p></div>'+
-'<div class="box"><b>Кто ты теперь</b>Скажи себе утром: «Я та, которая '+esc(S.id)+'». На силе воли хватает на неделю-две. А на том, кем ты себя считаешь, держится годами</div>'+
-'<div class="box"><b>Сохрани</b>Сделай скриншот и открой его в следующий трудный вечер</div>'+
-'<a class="btn" href="https://t.me/SREDA_PRODAZH" onclick="goal(\'to_channel\')">Вернуться в канал «Среда своих»</a>'+
+'<div class="box"><div class="k">Если сейчас трудно</div><h4 style="color:var(--brand)">'+esc(H[1])+'</h4><p>'+esc(H[2])+'</p></div>'+
+'<div class="box"><div class="k">Кто ты теперь</div><h4>«Я '+esc(S.id)+'»</h4><p>Скажи себе это утром, ещё до телефона. На силе воли хватает на неделю-две, а то, кем ты себя считаешь, держит годами</p></div>'+
+'<div class="box"><div class="k">Сохрани</div><p>Сделай скриншот этой страницы и открой его в следующий трудный вечер</p></div>'+
+'<div class="chan"><h4>Дальше вместе</h4><p>В канале «Среда своих» я пишу о том, как перестать держаться на силе воли: про тело, энергию, деньги и своё дело. Разбираю реальные истории, свои и клиентов, и даю то, что можно сделать в тот же день</p><a class="btn" href="https://t.me/SREDA_PRODAZH" onclick="goal(\'to_channel\')">Вернуться в канал</a></div>'+
 '<button class="back" onclick="go()">Пройти для другой цели</button>';
-show("r");goal('calc_submit',{sphere:sph,hard:hard})}
+show("r");goal('calc_submit',{sphere:st.s,hard:st.h})}
 </script>
 </body></html>
