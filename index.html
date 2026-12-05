@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Кто я в своей цели · калькулятор по схеме Дилтса · Среда своих</title>
+<meta name="description" content="Выбери сферу, пройди шесть ступенек и получи свою фразу «Я та, которая…» и один шаг на завтра">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+:root{--bg:#FAF6EE;--card:#fff;--line:#E6DDD0;--ink:#181316;--muted:#6A5F65;--brand:#B41335;--brand-d:#8E0D28;--soft:#FBECEF;--dark:#1B1518;
+--display:"Unbounded","Arial Black",system-ui,sans-serif;--body:"Golos Text",-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto;padding:16px 16px 56px}
+header{display:flex;align-items:center;gap:12px;padding:4px 0 14px}
+header img{width:50px;height:50px;border-radius:50%;object-fit:cover;border:2px solid var(--brand)}
+header b{display:block;font:700 14px var(--display)}header span{color:var(--muted);font-size:13px}
+.hero{background:var(--dark);color:#fff;border-radius:24px;padding:26px 20px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-50px;top:-50px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(180,19,53,.4),transparent 70%)}
+.tag{display:inline-block;background:rgba(180,19,53,.3);border:1px solid rgba(255,155,176,.35);color:#FFD6DF;font-size:11.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:12px}
+h1{font:800 23px/1.2 var(--display)}h1 em{font-style:normal;color:#FF7B95}
+.hero p{color:#E9DCDF;margin-top:12px;font-size:15px}
+.btn{display:block;width:100%;border:0;border-radius:16px;background:var(--brand);color:#fff;font:600 16px var(--body);padding:16px;margin-top:18px;cursor:pointer;text-align:center;text-decoration:none}
+.btn:active{background:var(--brand-d)}.btn.ghost{background:#fff;color:var(--brand);border:2px solid var(--brand)}
+.note{color:#BFAEB4;font-size:12.5px;text-align:center;margin-top:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;margin-top:16px}
+.step{color:var(--brand);font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.bar{height:6px;background:var(--line);border-radius:9px;margin:10px 0 16px;overflow:hidden}.bar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+h2{font:700 18px/1.3 var(--display);margin-bottom:14px}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px;font:500 15.5px/1.4 var(--body);color:var(--ink);cursor:pointer}
+.opt small{display:block;color:var(--muted);font-weight:400;font-size:13.5px;margin-top:2px}
+.opt:hover{border-color:var(--brand)}.opt:active{background:var(--soft)}
+.hidden{display:none}
+.lvl{display:inline-block;background:var(--soft);color:var(--brand);font-weight:600;border-radius:999px;padding:5px 12px;font-size:13px;margin-bottom:10px}
+.res h2{font-size:21px}.res p{margin-top:10px}
+.box{background:var(--soft);border-radius:16px;padding:14px 16px;margin-top:14px}
+.box b{display:block;color:var(--brand);font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;margin-bottom:4px}
+.phrase{font:700 17px/1.35 var(--display);color:var(--ink)}
+ol.dl{margin:8px 0 0 20px}ol.dl li{margin-top:6px}
+.meter{display:flex;gap:6px;margin:6px 0 4px}.meter i{flex:1;height:10px;border-radius:6px;background:var(--line)}.meter i.on{background:var(--brand)}
+.back{background:none;border:0;color:var(--muted);font:14px var(--body);margin-top:14px;cursor:pointer}
+.inp{width:100%;border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;font:15.5px/1.4 var(--body);margin-top:10px;resize:none}
+.inp:focus{outline:0;border-color:var(--brand)}.hint{color:var(--muted);font-size:14px;margin:-6px 0 6px}
+.lad{list-style:none;margin-top:10px}.lad li{padding:8px 0;border-top:1px dashed var(--line);font-size:14.5px}.lad li b{color:var(--brand);font-size:12px;letter-spacing:.04em;text-transform:uppercase;display:block}
+.cardres{background:var(--dark);color:#fff;border-radius:20px;padding:20px;margin-top:6px}.cardres .k{color:#FFB3C2;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.cardres .big{font:800 21px/1.25 var(--display);margin-top:8px}.cardres p{color:#E9DCDF;margin-top:10px;font-size:15px}
+</style></head><body><div class="wrap">
+<header><img src="img/avatar.png" alt="Елена Курскова"><div><b>Среда своих · Елена Курскова</b><span>Тело · Энергия · Деньги · Блог и бизнес</span></div></header>
+<section id="s0" class="hero"><span class="tag">Калькулятор · 3 минуты</span>
+<h1>Кто я в своей цели: соберу твою <em>фразу</em>, на которой держится результат</h1>
+<p>Похудеть, прийти в форму, начать высыпаться, разобраться с деньгами, вести блог. На силе воли хватает на неделю-две. Держится та, кто поменяла, кем себя считает. Пройди шесть ступенек по схеме Роберта Дилтса и получи свою фразу «Я та, которая…» и один шаг на завтра</p>
+<button class="btn" onclick="go()">Собрать мою фразу</button><div class="note">Без регистрации · карточку можно сохранить скриншотом</div></section>
+<section id="q" class="card hidden"><div class="step" id="stepn"></div><div class="bar"><i id="bar"></i></div><h2 id="qt"></h2><p class="hint" id="qh"></p><div id="opts"></div><button class="back" onclick="back()">← назад</button></section>
+<section id="r" class="card res hidden"></section>
+</div>
+<script>
+var YM_ID=114898493;function goal(n,p){try{if(window.ym)ym(YM_ID,'reachGoal',n,p)}catch(e){}}
+var SPH={
+body:{n:"Тело и вес",o:[
+["по утрам, до того как все проснутся,","вечером после работы","в обед, на свежем воздухе,","в выходные вместе с семьёй"],
+["иду на тренировку","выхожу на прогулку на 30 минут","готовлю себе нормальную еду","ставлю тарелку поменьше и ем без телефона"],
+["умею начинать с малого","умею слышать, когда телу плохо","учусь не бросать после пропуска"],
+["когда есть энергия, у меня получается всё остальное","я хочу жить долго и без боли","мне нравится, как я себя чувствую после движения"],
+["двигается каждый день","в хорошей форме и бережёт своё тело","ест спокойно, без заедания стресса"],
+["ради детей, которые смотрят на меня","ради себя через двадцать лет","ради всех дел, на которые нужна энергия"]]},
+sleep:{n:"Сон и энергия",o:[
+["каждый вечер","по утрам, сразу после пробуждения,","в течение дня"],
+["откладываю телефон за час до сна","ложусь в одно и то же время","выхожу на улицу хотя бы на 20 минут"],
+["умею замечать, когда устала","умею говорить «нет» лишнему","учусь отдыхать без чувства вины"],
+["энергия важнее времени: с силами я успеваю за час то, на что раньше уходил день","когда я высыпаюсь, я спокойнее с близкими","без сил не работает ни одна цель"],
+["высыпается и бережёт свою энергию","ложится вовремя, даже когда дела не доделаны","просыпается с силами"],
+["ради дел, которые я хочу успевать","ради близких, которым нужна спокойная я","ради себя, которая устала жить на последних силах"]]},
+money:{n:"Деньги",o:[
+["за утренним кофе","в конце каждой недели","в день, когда приходят деньги,"],
+["записываю все поступления и траты","откладываю часть с каждого дохода","считаю, сколько хочу получать через три месяца"],
+["умею считать","учусь спокойно говорить о деньгах","учусь называть цену"],
+["деньги дают мне свободу выбора","я заслуживаю получать за свою работу","спокойствие начинается, когда знаешь свои цифры"],
+["знает свои цифры","спокойно говорит о деньгах","умеет получать"],
+["ради свободы своей семьи","ради спокойной жизни без страха за завтра","ради того, чтобы помогать тем, кто мне дорог"]]},
+blog:{n:"Блог и продажи",o:[
+["утром, пока свежая голова,","в обеденный перерыв","вечером, когда дети спят,"],
+["пишу один пост","записываю одну сторис","пишу одному человеку, которому могу помочь"],
+["умею объяснять просто","знаю свою тему вдоль и поперёк","учусь писать без идеальности"],
+["моя польза кому-то сейчас очень нужна","молчать о том, что умеешь, значит прятать помощь","блог даёт мне свободу и доход"],
+["выходит к людям каждый будний день","говорит о своей пользе без стеснения","ведёт людей от поста до покупки"],
+["ради людей, которым я могу помочь","ради свободы работать, откуда хочу","ради своего дела и своей семьи"]]},
+biz:{n:"Свой бизнес",o:[
+["первым делом утром","в отдельный рабочий час без телефона","каждый день в одно и то же время"],
+["пишу одному тёплому человеку предложение с ценой","делаю один шаг к запуску продукта","считаю, сколько продаж нужно в этом месяце"],
+["умею решать задачи клиентов","умею договариваться","учусь доводить людей до оплаты"],
+["мой продукт меняет людям жизнь","довести до оплаты и значит помочь","своё дело даёт мне выбор"],
+["владеет своим делом","каждый день делает шаг к продажам","спокойно называет цену"],
+["ради клиентов, у которых уже есть результат","ради семьи, которая на меня опирается","ради жизни, которую я выбираю сама"]]},
+love:{n:"Отношения",o:[
+["вечером, когда остаюсь с собой,","в выходные","в обычный будний день"],
+["делаю одно дело для себя, которое откладывала","выхожу туда, где есть новые люди","говорю близким, что чувствую"],
+["умею слышать себя","умею радоваться мелочам","учусь просить о том, что мне нужно"],
+["я достойна любви уже сейчас","отношения начинаются с того, как я отношусь к себе","мне хорошо с собой, и с другими тоже будет"],
+["живёт полной жизнью уже сейчас","любит и бережёт себя","открыта людям"],
+["ради семьи, которую я хочу создать","ради себя, которая заслуживает тепла","ради детей, которые учатся любить, глядя на меня"]]}};
+var L=[
+["Окружение","Где и когда это будет происходить?","Первая ступенька: место и время. Без них цель живёт только в голове"],
+["Поведение","Что именно ты делаешь?","Одно конкретное действие. Его видно со стороны"],
+["Способности","Что ты для этого уже умеешь или чему учишься?","Опора, на которую можно встать"],
+["Убеждения","Почему это для тебя важно?","Здесь живёт то, ради чего не бросают через две недели"],
+["Идентичность","Кто ты, если делаешь это? «Я та, которая…»","Главная ступенька. Отсюда действия идут сами, без уговоров"],
+["Миссия","Ради чего и ради кого это больше, чем ты?","Самый верх. То, что держит, когда сил нет"]];
+var sph=null,A=[],R=[],cur=0;
+function show(id){["s0","q","r"].forEach(function(x){document.getElementById(x).classList.toggle("hidden",x!==id)});window.scrollTo(0,0)}
+function go(){cur=0;A=[];sph=null;goal('start');render()}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function cap(s){s=s.trim();return s.charAt(0).toUpperCase()+s.slice(1)}
+function clean(s){return s.trim().replace(/[,.]+$/,"")}
+function render(){show("q");var o=document.getElementById("opts");o.innerHTML="";
+document.getElementById("stepn").textContent=cur===0?"Старт":"Ступенька "+cur+" из 6 · "+L[cur-1][0];
+document.getElementById("bar").style.width=(cur/7*100)+"%";
+if(cur===0){document.getElementById("qt").textContent="Какая цель у тебя сейчас держится на силе воли?";document.getElementById("qh").textContent="Выбери одну сферу, остальные можно пройти потом";
+Object.keys(SPH).forEach(function(k){var b=document.createElement("button");b.className="opt";b.textContent=SPH[k].n;b.onclick=function(){sph=k;cur=1;render()};o.appendChild(b)});return}
+var l=L[cur-1];document.getElementById("qt").textContent=l[1];document.getElementById("qh").textContent=l[2];
+SPH[sph].o[cur-1].forEach(function(t){var b=document.createElement("button");b.className="opt";b.textContent=(cur===5?"Я та, которая ":"")+clean(t);b.onclick=function(){pick(t)};o.appendChild(b)});
+var ta=document.createElement("textarea");ta.className="inp";ta.rows=2;ta.placeholder="Или напиши своими словами";o.appendChild(ta);
+var nb=document.createElement("button");nb.className="btn ghost";nb.textContent="Дальше со своим ответом";nb.onclick=function(){if(ta.value.trim())pick(ta.value)};o.appendChild(nb)}
+function pick(t){A[cur-1]=clean(t);R[cur-1]=t.trim();cur++;cur>6?result():render()}
+function back(){if(cur===0){show("s0");return}cur--;render()}
+function result(){var S=SPH[sph],idt=A[4].replace(/^я та,? которая\s*/i,"");
+var lad="";for(var i=5;i>=0;i--)lad+='<li><b>'+L[i][0]+'</b>'+esc(i===4?"Я та, которая "+idt:cap(A[i]))+'</li>';
+document.getElementById("r").innerHTML='<span class="lvl">'+S.n+'</span>'+
+'<div class="cardres"><div class="k">Кто я в этой цели</div><div class="big">«Я та, которая '+esc(idt)+'»</div><p>Потому что '+esc(A[3])+'. Я '+esc(A[2])+'. И всё это '+esc(A[5])+'</p></div>'+
+'<div class="box"><b>Мой шаг на завтра</b>'+esc(cap(R[0]))+' я '+esc(A[1])+'</div>'+
+'<div class="box"><b>Теперь спустись вниз</b>Прочитай ступеньки сверху вниз, от миссии к окружению, уже от лица этой женщины. Обрати внимание, как звучит твой шаг на завтра после этого<ol class="lad">'+lad+'</ol></div>'+
+'<div class="box"><b>Сохрани карточку</b>Сделай скриншот и поставь фразу туда, где увидишь утром: в заметки или на заставку телефона. Первое время говори о цели только от этого лица</div>'+
+'<a class="btn" href="https://t.me/SREDA_PRODAZH" onclick="goal(\'to_channel\')">Вернуться в канал «Среда своих»</a>'+
+'<button class="back" onclick="go()">Собрать фразу для другой сферы</button>';
+show("r");goal('calc_submit',{sphere:sph})}
+</script>
+</body></html>
